@@ -3,7 +3,7 @@ layout: page
 title: Roadmap
 ---
 
-## Version 1.30.001 Release [Released]
+## Version 1.30.100 Release [Released]
 ### Release: December 22, 2026
 With this release, TFE is a complete replacement for DosBox for most players. This release includes the perspective-correct GPU renderer. This milestone has been successfully reached.
 

@@ -3,8 +3,8 @@ layout: page
 title: Downloads
 ---
 **Downloads**
-* [Version 1.30.001, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip)<br>
-* [Version 1.30.001, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.001.zip)
+* [Version 1.30.100, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-v1.30.100.zip)<br>
+* [Version 1.30.100, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.100.zip)
  
 **Editor Documentation**
 This is still WIP and incomplete
@@ -29,12 +29,12 @@ The release of version 1.0 is a momentus event but it is not the end of the road
 * If you run into other issues, see [documentation](https://theforceengine.github.io/Documentation.html).
 
 ## Download TFE Versions
-## Version 1.30.001
-**Windows Build** [TheForceEngine-v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip) <br>
-**Source Code** [v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.001.zip) <br>
-**Visual Studio PDB** [TheForceEngine-PDB-v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-PDB-v1.30.001.zip)
+## Version 1.30.100
+**Windows Build** [TheForceEngine-v1.30.100.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-v1.30.100.zip) <br>
+**Source Code** [v1.30.100.zip](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.100.zip) <br>
+**Visual Studio PDB** [TheForceEngine-PDB-v1.30.100.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-PDB-v1.30.100.zip)
 
-# The Force Engine 1.30.001
+# The Force Engine 1.30.100
 
 This release covers everything since 1.22.420, including the changes from the 1.30.000 pre-release. Highlights are remastered cutscenes, macOS support, a better save system, and many new tools for modders.
 

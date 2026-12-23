@@ -3,8 +3,8 @@ layout: page
 title: Downloads
 ---
 **Downloads**
-* [Version 1.30.100, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-v1.30.100.zip)<br>
-* [Version 1.30.100, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.100.zip)
+* [Version 1.30.100, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v.1.30.100/TheForceEngine-v1.30.100.zip)<br>
+* [Version 1.30.100, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v.1.30.100.zip)
  
 **Editor Documentation**
 This is still WIP and incomplete

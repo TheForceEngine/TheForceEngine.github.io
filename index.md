@@ -7,9 +7,9 @@ title: Home
 **A purchased copy of the original game is required and is not provided by The Force Engine.** The [documentation](https://theforceengine.github.io/Documentation.html) has information on how to legally purchase Dark Forces. TFE is **not** a remaster, it is essentially a source port designed to run the *original* game natively on modern systems with quality of life improvements and optional enhancements. Dark Forces and Outlaws are owned by Disney and are still active, commercial products. The IP is owned solely by Disney. 
 
 ## Current Version
-Version 1.30.001
+Version 1.30.100
 
-**[Download the latest Windows version (1.30.001)](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip)**
+**[Download the latest Windows version (1.30.100)](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-v1.30.100.zip)**
 
 [All downloads and previous versions](https://theforceengine.github.io/downloads.html)
 

@@ -3,8 +3,8 @@ layout: page
 title: Downloads
 ---
 **Downloads**
-* [Version 1.22.42, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.22.420/TheForceEngine-v1.22.420.zip)<br>
-* [Version 1.22.42, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.22.420.zip)
+* [Version 1.30.001, Windows Build](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip)<br>
+* [Version 1.30.001, Source Code](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.001.zip)
  
 **Editor Documentation**
 This is still WIP and incomplete
@@ -29,6 +29,58 @@ The release of version 1.0 is a momentus event but it is not the end of the road
 * If you run into other issues, see [documentation](https://theforceengine.github.io/Documentation.html).
 
 ## Download TFE Versions
+## Version 1.30.001
+**Windows Build** [TheForceEngine-v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip) <br>
+**Source Code** [v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.30.001.zip) <br>
+**Visual Studio PDB** [TheForceEngine-PDB-v1.30.001.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-PDB-v1.30.001.zip)
+
+# The Force Engine 1.30.001
+
+This release covers everything since 1.22.420, including the changes from the 1.30.000 pre-release. Highlights are remastered cutscenes, macOS support, a better save system, and many new tools for modders.
+
+## Highlights
+* **Remastered cutscenes:** OGV cutscene playback with subtitles and remaster credits. Mods can use it too. (#604)
+* **macOS support:** TFE now builds on both Intel and Apple Silicon Macs, with automated Mac builds. (#473, #584, #626, #669)
+* **Better saves:** Quicksaves now alternate so you don't overwrite your last one, and saves can be sorted. The Save, Load and Replay screens have a cleaner layout. (#627, #661)
+* **Mod versioning:** Mods can state the minimum TFE version they need. Players on an older version get a warning before launch. (#663)
+
+## Gameplay and UI
+* Secret count display and HUD centering option (#570)
+* New map options to show secrets and unexplored areas, or hide objects (#562)
+* Warning when running on an integrated GPU (#631)
+* Collapsible game settings (#594)
+* French captions and an updated German translation (#583, #646)
+
+## Modding and scripting
+* Custom projectiles and effects, including for player weapons (#621)
+* Burst fire, collision properties and alert sounds for custom enemies (#585, #589, #607, #630)
+* Custom loading screens through MOD_CONF (#580)
+* ForceScript can send messages, change object logic data, and get all objects in a sector (#564, #568, #582)
+* Logics can trigger scripts on death, alert and pickup (#574)
+* Missing level scripts no longer flood the log with errors (#643)
+
+## Level editor
+* Undo/redo for level notes (#595)
+* INF and object editor updates, including class-specific list indexes (#576, #596, #644, #657)
+* Fixes for level bounds, layers, guidelines and a wall index crash (#606, #615, #641)
+* Other selection and playtest launch improvements (#635, #656)
+
+## Fixes
+* Boba Fett's movement and attack timing (#577)
+* Players no longer start a mission with a weapon they don't have (#563)
+* Camera reset after death (#660)
+* Camera pitch clamping in the software renderer (#599)
+* Support for floor and ceiling textures that aren't 64x64 in the floating-point renderer (#591)
+* Smoother VUE animation when angles cross 0/360 degrees (#600)
+* Texture flags are now kept in saved games (#603)
+* Escape no longer opens the menu when skipping a cutscene (#622)
+* Caption, INF parsing, mod loader path and empty GOL file fixes (#588, #611, #642, #655)
+* Profiler display and pause crash fixes (#658, #659)
+* Various build, compatibility and code cleanup fixes (#569, #590, #593, #609, #612, #617, #629, #632)
+
+## Thank you
+@acpushbutton, @apancik, @badgeromen, @carlo-bramini, @ifeldshteyn, @jerethk, @kevinfoley, @luciusDXL, @mlauss2, @RC2225, @tomkidd and @WeedyWeedSmoker
+
 ## Version 1.22.420
 **Windows Build** [TheForceEngine-v1.22.420.zip](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.22.420/TheForceEngine-v1.22.420.zip) <br>
 **Source Code** [v1.22.420.zip](https://github.com/TheForceEngine/TheForceEngine/archive/refs/tags/v1.22.420.zip) <br>

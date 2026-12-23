@@ -7,7 +7,11 @@ title: Home
 **A purchased copy of the original game is required and is not provided by The Force Engine.** The [documentation](https://theforceengine.github.io/Documentation.html) has information on how to legally purchase Dark Forces. TFE is **not** a remaster, it is essentially a source port designed to run the *original* game natively on modern systems with quality of life improvements and optional enhancements. Dark Forces and Outlaws are owned by Disney and are still active, commercial products. The IP is owned solely by Disney. 
 
 ## Current Version
-Version 1.22.420
+Version 1.30.001
+
+**[Download the latest Windows version (1.30.001)](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.001/TheForceEngine-v1.30.001.zip)**
+
+[All downloads and previous versions](https://theforceengine.github.io/downloads.html)
 
 ## Current Features
 * Full Dark Forces support, including mods. Outlaws support is coming in version 2.0.
@@ -47,7 +51,7 @@ That said a true color option, which will enable optional texture filtering, wil
 Linux is now supported but it requires additional setup. For now, you will need to compile from source in order to run Linux. For more information, the Downloads page includes links and further instructions. In addition, a Flatpak/snap (or similar) package is planned for version 1.10, alleviating the need to manually compile the project. Think of version 1.09 as "Linux Early Access." If you don't want to compile the code, it might be better to use Windows for now or wait for version 1.10.
 
 ## Minimum Requirements
-* Windows 7, 64 bit / modern Linux Distro.
+* Windows 7, 64 bit / modern macOS silicon and Linux Distro.
 * OpenGL 3.3
 
 Note that there are plans to lower the requirements for using the classic software renderer in the future. However, the minimum requirements for GPU Renderer support are here to stay. For now only OpenGL is supported, which might limit the use of some older Intel integrated GPUs that would otherwise be capable. There are near-term plans to add DirectX 10/11, Vulkan, and maybe Metal render backends which should enable more GPUs to run the engine efficiently.

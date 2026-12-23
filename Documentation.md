@@ -14,7 +14,7 @@ If you want to use custom sound fonts, copy the "sf2" files into the `SoundFonts
 * If you get a message saying *MFPlat.DLL was not found* you may not have the *Media Feature Pack* installed, which is the default. To fix *Open Settings, Apps & features. On the right side, click Optional features. Install “Media Feature Pack”*
 
 ## Minimum Requirements
-* Windows 7, 64-bit or modern Linux distro
+* Windows 7, 64-bit, macOS or modern Linux distro
 * GPU with OpenGL 3.3 or better compatibility
 
 *Note that there are plans to lower the requirements for using the classic software renderer in the future. However, the minimum requirements for GPU Renderer support are here to stay. For now only OpenGL is supported, which might limit the use of some older Intel integrated GPUs that would otherwise be capable. There are near-term plans to add DirectX 10/11, Vulkan, and maybe Metal render backends which should enable more GPUs to run the engine efficiently.*

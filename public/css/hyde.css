@@ -98,6 +98,10 @@ a.sidebar-nav-item:focus {
 .sidebar-nav-item.active {
   font-weight: bold;
 }
+.sidebar a.sidebar-nav-download {
+  color: #2ec4b6;
+  font-weight: bold;
+}
 
 ul.task-list > li {
     list-style-type: none;    /* removes disks */

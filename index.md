@@ -9,7 +9,7 @@ title: Home
 ## Current Version
 Version 1.30.100
 
-**[Download the latest Windows version (1.30.100)](https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.30.100/TheForceEngine-v1.30.100.zip)**
+**[Download the latest Windows version (1.30.100)](https://github.com/TheForceEngine/TheForceEngine/releases/download/v.1.30.100/TheForceEngine-v1.30.100.zip)**
 
 [All downloads and previous versions](https://theforceengine.github.io/downloads.html)
 
